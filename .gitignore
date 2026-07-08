@@ -1,0 +1,40 @@
+# OS/editor files
+.DS_Store
+*.swp
+*~
+.trae/
+
+# R/RStudio state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large, controlled, or reproducible data
+data/raw/
+data/processed/
+data/results/
+output/
+
+# Manuscripts, references, and local working documents
+ref/
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# API credentials and local environment
+.env
+.Renviron
+*.key
+*.pem
